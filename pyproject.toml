@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finlog"
+version = "1.0.0"
+description = "Небольшой CLI для учёта личных расходов на чистом Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tuwkan4ik" }]
+keywords = ["cli", "finance", "expenses", "budget"]
+
+[project.scripts]
+finlog = "finlog.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["finlog*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
